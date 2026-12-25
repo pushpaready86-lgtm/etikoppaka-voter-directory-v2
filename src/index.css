@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --vd-primary: #315CF5;
+  --vd-secondary: #00BFA6;
+  --vd-accent: #8B5CF6;
+  --vd-bg: #F5F7FC;
+  --vd-bg-secondary: #EEF2FA;
+  --vd-card: #FFFFFF;
+  --vd-text: #182230;
+  --vd-text-secondary: #718096;
+  --vd-border: #E2E8F0;
+  --vd-success: #16A36A;
+  --vd-warning: #F5A623;
+  --vd-danger: #EF5350;
+}
+
+.dark {
+  --vd-primary: #6685FF;
+  --vd-secondary: #24D6BE;
+  --vd-accent: #A78BFA;
+  --vd-bg: #0B1020;
+  --vd-bg-secondary: #111A2E;
+  --vd-card: #18243A;
+  --vd-text: #F8FAFC;
+  --vd-text-secondary: #A3AEC2;
+  --vd-border: #25344E;
+  --vd-success: #22C55E;
+  --vd-warning: #FBBF24;
+  --vd-danger: #F87171;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--vd-bg);
+  color: var(--vd-text);
+  margin: 0;
+  padding: 0;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  overscroll-behavior-y: contain;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(113, 128, 150, 0.3);
+  border-radius: 9999px;
+}
+
+@keyframes heartPop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}
+
+.animate-heart-pop {
+  animation: heartPop 0.3s ease-out;
+}
